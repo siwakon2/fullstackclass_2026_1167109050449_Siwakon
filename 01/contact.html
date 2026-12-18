@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>My Portfolio </h2>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Me</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+
+        <h1>Contact Me </h1>
+
+        <p>กรอกข้อมูลเพื่อส่งข้อความถึงฉัน</p>
+
+        <form id="contactForm" novalidate>
+
+            <label for="name">ชื่อ-นามสกุล</label><br>
+            <input type="text" id="name"
+                placeholder="กรอกชื่อ-นามสกุล"><br>
+
+            <label for="email">อีเมล</label><br>
+            <input type="email" id="email"
+                placeholder="กรอกอีเมล"><br>
+
+            <label for="subject">หัวข้อ</label><br>
+            <input type="text" id="subject"
+                placeholder="กรอกหัวข้อที่ต้องการติดต่อ"><br>
+
+            <label for="message">ข้อความ</label><br>
+            <textarea id="message"
+                placeholder="พิมพ์ข้อความของคุณ"></textarea><br>
+
+            <button type="submit" class="btn">
+                Send Message 
+            </button>
+
+        </form>
+
+        <a href="index.html" class="back-link">
+            ← กลับหน้าหลัก
+        </a>
+
+    </section>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
